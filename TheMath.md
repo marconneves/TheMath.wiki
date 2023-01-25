@@ -1,6 +1,5 @@
 ![TheMath][the-math-logo]
 
-# TheMath
 Lib with function to execute operations arithmetics, and you can resolve string operation with resolve.
 
 ## Installation
