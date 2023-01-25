@@ -1,3 +1,1 @@
-
-***
 TheMath by TheMarkWill
