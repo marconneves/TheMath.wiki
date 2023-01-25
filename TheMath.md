@@ -2,7 +2,7 @@
 
 Lib with function to execute operations arithmetics, and you can resolve string operation with resolve.
 
-## Installation
+# Installation
 You can install with [npm][the-math-npm]:
 ```bash
   npm install the-math
@@ -13,7 +13,7 @@ You can install with [yarn][the-math-yarn]:
   yarn add the-math
 ```
 
-## Features
+# Features
 
 - chain     - Solve a chain of complex operations.
 - subtract  - Solve subtraction between 2 numbers.
