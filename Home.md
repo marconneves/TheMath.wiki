@@ -22,3 +22,8 @@ You can install with [yarn][the-math-yarn]:
 - divide    - Solve division between 2 numbers.
 - multiply  - Solve multiplication between 2 numbers.
 - resolve   - Solve a string operation arithmetic.
+
+<!-- Markdown link & img's -->
+[the-math-logo]: https://i.imgur.com/yxNTfFh.png
+[the-math-npm]: https://www.npmjs.com/package/the-math
+[the-math-yarn]: https://yarnpkg.com/package/the-math
